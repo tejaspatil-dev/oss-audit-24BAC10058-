@@ -33,7 +33,7 @@ git clone https://github.com/tejaspatil-dev/oss-audit-24BAC10058-
 
 ### Step 2: Navigate to directory
 
-cd oss-audit-24BCY10077-
+cd oss-audit-24BAC10058-
 
 ### Step 3: Give permission
 
